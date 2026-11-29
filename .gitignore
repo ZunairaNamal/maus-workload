@@ -1,0 +1,9 @@
+# data is not redistributed
+MAUS/
+data/
+synthetic_data/
+results_synthetic/
+results/features_raw.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
